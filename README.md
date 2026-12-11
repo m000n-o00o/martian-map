@@ -22,10 +22,14 @@ Each leg was measured in Mars Trek and checked against NASA EVA range limits.
 - `data/route.geojson`: generated from `points.csv`
 - `data/elevation_*.csv`: MOLA elevation profiles exported from Mars Trek
 - `build_route.py`: builds `route.geojson` from `points.csv`
-- `images/`: stop images
+- `docs/`: presentation (`Marineris.pdf`), Perseverance image credits, and visual identity notes
 
 ## Update the route
+Edit `data/points.csv`, then run:
+
+```bash
 python3 build_route.py
+```
 
 ## Data sources
 - NASA Mars Trek: Viking MDIM 2.1 mosaic, Jezero Visible Mosaic (HiRISE, CTX, HRSC), points of interest, distance and elevation tools
